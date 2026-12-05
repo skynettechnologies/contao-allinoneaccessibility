@@ -1,0 +1,4 @@
+services:
+
+    skynettechnologies.Allinoneaccessibility.aioa_template_listener:
+        class: Skynettechnologies\ContaoAllinoneaccessibility\EventListener\AddFrontendAssetsListener

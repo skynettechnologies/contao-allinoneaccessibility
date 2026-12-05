@@ -1,0 +1,3 @@
+skynet_aioa:
+    resource: '../vendor/skynettechnologies/contao-allinoneaccessibility/src/Controller/'
+    type: attribute
